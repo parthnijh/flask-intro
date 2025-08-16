@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>This is the form</h1>
+    <form action="{{url_for('form')}}" method="post">
+    <input type="text" name="name" placeholder="enter name"></input>
+    <input type="text" name="subject" placeholder="enter sub marks"></input>
+    <button type="submit">submit</button>
+
+    </form>
+
+    <br>The marks are {{score}}</br>
+    
+    
+    
+    
+</body>
+</html>
